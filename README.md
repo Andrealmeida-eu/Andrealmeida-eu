@@ -9,7 +9,7 @@ Meu foco é construir sistemas que resolvem gargalos reais de negócio — de pl
 ###  Projetos em Destaque
 
 * **[Industrial Maintenance Manager](https://github.com/Andrealmeida-eu/industrial-maintenance-manager)** — Sistema Full Stack (Java Spring Boot, Next.js, TypeScript, Docker, SQLite) criado para estruturar o controle de manutenção de bancada, ordens de serviço, estoque de peças e histórico operacional em ambiente fabril.
-* **[Instituto Musical — ERP (API & Front-end)](https://github.com/Andrealmeida-eu/Instituto_Musical-API)** — Sistema web em produção desenvolvido para gestão completa de escola de música, loja e prestação de serviços. Arquitetura modular em Java Spring Boot com autenticação JWT, controle financeiro, agenda e front-end em Next.js/React.
+* **[Instituto Musical — ERP (API & Front-end)](https://github.com/Andrealmeida-eu/instituto-musical-erp.git)** — Sistema web em produção desenvolvido para gestão completa de escola de música, loja e prestação de serviços. Arquitetura modular em Java Spring Boot com autenticação JWT, controle financeiro, agenda e front-end em Next.js/React.
 * **[IIoT Thermal Digital Twin](https://github.com/Andrealmeida-eu/iiot-thermal-digital-twin-motor-monitoring)** — Plataforma de manutenção preditiva de motores e servomotores industriais utilizando ESP32 (sensor Hall), MQTT, FastAPI, cálculo térmico $I^2t$, detecção de anomalias com Machine Learning e dashboards no Grafana.
 * **[WhatsApp Multi-Tenant AI Agent](https://github.com/Andrealmeida-eu/whats-boot-mult_tenant-ai---langgraph)** — Plataforma SaaS multi-tenant para automação de atendimento via WhatsApp construída com FastAPI, LangGraph, Redis (buffer e deduplicação de mensagens) e integração com múltiplos provedores.
 
